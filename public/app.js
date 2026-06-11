@@ -13,14 +13,14 @@ const BASE_BET = 100;
 const DECKS = 6;
 const RESHUFFLE_AT_CARDS = 78;
 const WIN_LINES = [
-  "Arrr! Treasure for the hold!",
-  "Yo-ho-ho! We plundered that hand!",
+  "Arrr! Treasure for the hold, me hearties!",
+  "Yo ho ho! We plundered that hand!",
   "Shiver me doubloons, that be a fine win!"
 ];
 const LOSS_LINES = [
   "Arrr... the tide took our treasure.",
-  "Blimey, that hand walked the plank.",
-  "Shiver me timbers, the dealer got us."
+  "Blimey... that hand walked the plank.",
+  "Shiver me timbers... the dealer got us."
 ];
 const PIRATE_IMAGES = {
   win: {
@@ -33,12 +33,12 @@ const PIRATE_IMAGES = {
   }
 };
 const PIRATE_AUDIO = {
-  "Arrr! Treasure for the hold!": "/assets/pirate-win-treasure.wav",
-  "Yo-ho-ho! We plundered that hand!": "/assets/pirate-win-plundered.wav",
-  "Shiver me doubloons, that be a fine win!": "/assets/pirate-win-doubloons.wav",
-  "Arrr... the tide took our treasure.": "/assets/pirate-loss-treasure.wav",
-  "Blimey, that hand walked the plank.": "/assets/pirate-loss-plank.wav",
-  "Shiver me timbers, the dealer got us.": "/assets/pirate-loss-dealer.wav"
+  "Arrr! Treasure for the hold, me hearties!": "/assets/pirate-win-treasure.mp3",
+  "Yo ho ho! We plundered that hand!": "/assets/pirate-win-plundered.mp3",
+  "Shiver me doubloons, that be a fine win!": "/assets/pirate-win-doubloons.mp3",
+  "Arrr... the tide took our treasure.": "/assets/pirate-loss-treasure.mp3",
+  "Blimey... that hand walked the plank.": "/assets/pirate-loss-plank.mp3",
+  "Shiver me timbers... the dealer got us.": "/assets/pirate-loss-dealer.mp3"
 };
 
 const audio = {

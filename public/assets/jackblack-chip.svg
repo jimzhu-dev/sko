@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">JackBlack chip</title>
+  <desc id="desc">A black and gold casino chip with the letters JB.</desc>
+  <circle cx="64" cy="64" r="60" fill="#151513"/>
+  <circle cx="64" cy="64" r="47" fill="#f8f2df"/>
+  <circle cx="64" cy="64" r="36" fill="#151513"/>
+  <path fill="#f2c14e" d="M59 4h10v26H59zM59 98h10v26H59zM4 59h26v10H4zM98 59h26v10H98z"/>
+  <path fill="#d64045" d="m23 16 7-7 18 18-7 7zM80 94l7-7 18 18-7 7zM16 105l18-18 7 7-18 18zM87 34l18-18 7 7-18 18z"/>
+  <text x="64" y="72" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="800" fill="#f2c14e">JB</text>
+</svg>

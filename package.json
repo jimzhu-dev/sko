@@ -1,0 +1,23 @@
+{
+  "name": "jackblack",
+  "version": "1.0.0",
+  "description": "JackBlack is a blackjack trainer with live strategy recommendations and shoe intelligence.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check server.js && node --check public/blackjack.js && node --check public/app.js",
+    "test": "node test/strategy.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "blackjack",
+    "trainer",
+    "oci",
+    "hackathon",
+    "strategy"
+  ],
+  "license": "MIT"
+}

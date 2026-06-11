@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0f6b4f">
+    <title>JackBlack</title>
+    <link rel="icon" href="/assets/jackblack-chip.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand-lockup">
+          <img src="/assets/jackblack-chip.svg" alt="" class="brand-mark">
+          <div>
+            <h1>JackBlack</h1>
+            <p id="roundStatus">Live blackjack recommendations</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button class="icon-button" id="reloadBankrollButton" type="button" title="Reload bankroll" aria-label="Reload bankroll">
+            <span aria-hidden="true">$</span>
+          </button>
+          <button class="primary-button" id="newRoundButton" type="button">
+            <span aria-hidden="true">↻</span>
+            New Round
+          </button>
+        </div>
+      </header>
+
+      <main class="game-layout">
+        <section class="table-zone" aria-label="Blackjack table">
+          <div class="felt-table">
+            <div class="pirate-runner" id="pirateRunner">
+              <div class="pirate-speech" id="pirateSpeech" aria-live="polite"></div>
+              <img
+                id="pirateImage"
+                src="/assets/pirate-character.png"
+                alt="Celebrating pirate with SKO bandana, red beard, buck teeth, wooden leg, and parrot"
+              >
+            </div>
+            <audio id="pirateVoice" preload="auto" aria-hidden="true"></audio>
+
+            <div class="dealer-area">
+              <div class="lane-header">
+                <span>Dealer</span>
+                <strong id="dealerTotal">?</strong>
+              </div>
+              <div class="card-row" id="dealerCards"></div>
+            </div>
+
+            <div class="recommendation-badge" id="tableRecommendation">
+              <span>Live Call</span>
+              <strong>Deal</strong>
+            </div>
+
+            <div class="player-area">
+              <div class="lane-header">
+                <span>Player</span>
+                <strong id="activeTotal">0</strong>
+              </div>
+              <div class="hands-grid" id="playerHands"></div>
+            </div>
+          </div>
+
+          <div class="move-bar" aria-label="Player moves">
+            <button id="hitButton" type="button" title="Hit">
+              <span aria-hidden="true">+</span>
+              Hit
+            </button>
+            <button id="standButton" type="button" title="Stand">
+              <span aria-hidden="true">✓</span>
+              Stand
+            </button>
+            <button id="doubleButton" type="button" title="Double">
+              <span aria-hidden="true">×2</span>
+              Double
+            </button>
+            <button id="splitButton" type="button" title="Split">
+              <span aria-hidden="true">⇄</span>
+              Split
+            </button>
+          </div>
+
+          <section class="coach-panel recommendation-panel">
+            <div class="panel-heading">
+              <span>Recommendation</span>
+              <strong id="confidenceLabel">Ready</strong>
+            </div>
+            <div class="callout-action" id="coachAction">Deal</div>
+            <p class="callout-reason" id="coachReason">The next round is ready.</p>
+            <div
+              class="confidence-meter"
+              id="confidenceMeterTrack"
+              role="meter"
+              aria-label="Recommendation confidence 32%"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="32"
+              data-percent="32%"
+              tabindex="0"
+              title="Recommendation confidence: 32%"
+            >
+              <span id="confidenceMeter"></span>
+            </div>
+            <div class="decision-factors" id="decisionFactors"></div>
+          </section>
+        </section>
+
+        <aside class="coach-zone" aria-label="JackBlack coach">
+          <section class="metrics-grid" aria-label="Game metrics">
+            <div class="metric-tile">
+              <span>Bankroll</span>
+              <strong id="bankrollMetric">$2,500</strong>
+            </div>
+            <div class="metric-tile">
+              <span>Bet</span>
+              <strong id="betMetric">$100</strong>
+            </div>
+            <div class="metric-tile">
+              <span>Running Count</span>
+              <strong id="runningCountMetric">0</strong>
+            </div>
+            <div class="metric-tile">
+              <span>True Count</span>
+              <strong id="trueCountMetric">0.0</strong>
+            </div>
+          </section>
+
+          <section class="coach-panel compact">
+            <div class="panel-heading">
+              <span>Shoe Intel</span>
+              <strong id="shoeMetric">6.0 decks</strong>
+            </div>
+            <div class="shoe-track">
+              <span id="shoeTrackFill"></span>
+            </div>
+            <div class="mini-stats">
+              <span id="penetrationMetric">0% dealt</span>
+              <span id="countNote">Balanced shoe</span>
+            </div>
+          </section>
+
+          <section class="coach-panel compact">
+            <div class="panel-heading">
+              <span>Round Log</span>
+              <strong id="roundMetric">0</strong>
+            </div>
+            <ol class="round-log" id="roundLog"></ol>
+          </section>
+        </aside>
+      </main>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
